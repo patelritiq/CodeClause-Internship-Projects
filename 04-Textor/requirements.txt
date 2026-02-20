@@ -1,0 +1,7 @@
+# Textor Dependencies
+
+nltk>=3.6.0
+
+# Note: Tkinter is included with Python standard library
+# Run this after installation to download NLTK words corpus:
+# python -c "import nltk; nltk.download('words')"

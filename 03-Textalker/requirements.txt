@@ -1,0 +1,5 @@
+# Textalker Dependencies
+
+pyttsx3>=2.90
+
+# Note: Tkinter is included with Python standard library

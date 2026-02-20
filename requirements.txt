@@ -1,0 +1,17 @@
+# CodeClause Internship Projects - All Dependencies
+
+# LinkShrinkr (Flask Web App)
+Flask>=2.0.0
+SQLAlchemy>=1.4.0
+bcrypt>=3.2.0
+
+# QChat (NiceGUI Real-time Chat)
+nicegui>=1.0.0
+
+# Textalker (Text-to-Speech)
+pyttsx3>=2.90
+
+# Textor (Text Editor with Spell Check)
+nltk>=3.6.0
+
+# Note: Tkinter is included with Python standard library

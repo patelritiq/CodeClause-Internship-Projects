@@ -1,0 +1,3 @@
+# QChat Dependencies
+
+nicegui>=1.0.0
